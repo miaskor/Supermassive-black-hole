@@ -3,6 +3,9 @@
   "tree": {
     "$className": "DataModel",
     "ReplicatedStorage": {
+      "ArenaRemote": {
+        "$className": "RemoteEvent"
+      },
       "Shared": {
         "$path": "src/shared"
       }
